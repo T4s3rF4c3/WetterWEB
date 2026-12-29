@@ -13,9 +13,13 @@ Eine Wetterseite, die mehrere Quellen an einem Ort zusammenführt: DWD-Regenrada
 - **Amtliche Warnungen** des DWD für den Ort, nach Stufe sortiert.
 - **Modellvergleich:** DWD MOSMIX, DWD ICON, ECMWF, NOAA GFS, Météo-France, UK Met Office und KNMI in einem Diagramm, mit Median und Spanne, für 48 Stunden, 7 oder 16 Tage. Die Seite nennt den Zeitpunkt, an dem die Quellen am weitesten auseinanderliegen.
 - **Die nächsten Tage:** Median aller Quellen je Tag, wie viele Quellen Regen sehen und wie einig sie sich sind – wahlweise 7 oder bis zu 16 Tage. Jedes Modell endet an seiner eigenen Reichweite (KNMI nach 2,5, Météo-France nach 4, ICON nach 7 Tagen). Ab Tag 8 bleiben ECMWF, GFS und bis Tag 10 MOSMIX; die Seite weist darauf hin.
-- **Unsicherheit aus Ensembles:** Für jeden Tag wertet die Seite 82 Rechenläufe aus (51 von ECMWF, 31 von GFS). Die Tabelle zeigt, in welcher Spanne 80 % der Läufe beim Höchstwert liegen, und als Regenrisiko den Anteil der Läufe mit mindestens 1 mm.
+- **Unsicherheit aus Ensembles:** Für jeden Tag wertet die Seite 82 Rechenläufe aus (51 von ECMWF, 31 von GFS). Die Tagesdetails zeigen, in welcher Spanne 80 % der Läufe beim Höchstwert liegen, und als Regenrisiko den Anteil der Läufe mit mindestens 1 mm.
+
+Beim ersten Besuch startet die Seite mit einem Suchfeld, danach mit dem zuletzt gewählten Ort. Ein Klick auf das Logo führt zurück zur Suche.
 
 Ortssuche, Standort per GPS, Klick in die Karte, Favoriten sind eingebaut. Der Hintergrund folgt Wetter und Tageszeit am gewählten Ort.
+
+Die Seite ist in vier Bereiche geteilt: **Heute** (Lage, Stunden, Messwerte), **Radar** (Karte und Regenverlauf), **Tage** (bis 16 Tage, Details je Tag zum Aufklappen) und **Modelle** (Vergleich der Quellen). Jeder Bereich hat eine eigene Adresse, zum Beispiel `#radar`.
 
 ## Starten
 

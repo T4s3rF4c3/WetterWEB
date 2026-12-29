@@ -4,6 +4,7 @@ import { WET_RATE, niceTicks, nowcastVerdict, rateLabel } from '../lib/logic.ts'
 import type { NowcastVerdict } from '../lib/logic.ts';
 import { n, time } from '../lib/format.ts';
 import type { RatePoint } from '../lib/types.ts';
+import { Icon } from './Icons.tsx';
 import { useWidth } from './ModelChart.tsx';
 
 const H = 170;
@@ -33,6 +34,22 @@ interface Props {
   radar: RatePoint[] | null;
   model: RatePoint[];
   now: number;
+}
+
+/** Kurzfassung für „Heute", führt zum Radar. */
+export function RainTeaser({ radar, now }: { radar: RatePoint[] | null; now: number }) {
+  const pts = (radar ?? []).filter((p) => p.t >= now - 35 * MIN && p.t <= now + 120 * MIN).sort((a, b) => a.t - b.t);
+  const { title, sub } = headline(nowcastVerdict(pts, now), now);
+  return (
+    <a className="card teaser" href="#radar">
+      <span>
+        <span className="card-title">Regen</span>
+        <strong>{title}</strong>
+        <span className="muted">{sub}</span>
+      </span>
+      <Icon name="next" />
+    </a>
+  );
 }
 
 export function Nowcast({ radar, model, now }: Props) {

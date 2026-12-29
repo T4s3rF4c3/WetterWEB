@@ -21,7 +21,7 @@ export function useWidth(ref: RefObject<HTMLElement | null>): number {
 export const sourceColor = (id: string) => `var(--s${SOURCES.findIndex((s) => s.id === id) + 1})`;
 const sourceLabel = (id: string) => SOURCES.find((s) => s.id === id)?.label ?? id;
 
-const H = 320;
+const H = 380;
 const M = { top: 30, right: 14, bottom: 26, left: 44 };
 
 /** Ab welcher Spanne die Quellen als „uneinig" gelten. */

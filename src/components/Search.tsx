@@ -3,7 +3,7 @@ import { searchPlaces } from '../lib/api.ts';
 import type { Place } from '../lib/types.ts';
 import { Icon } from './Icons.tsx';
 
-export function Search({ onSelect }: { onSelect: (p: Place) => void }) {
+export function Search({ onSelect, autoFocus }: { onSelect: (p: Place) => void; autoFocus?: boolean }) {
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<Place[]>([]);
   const [open, setOpen] = useState(false);
@@ -71,6 +71,7 @@ export function Search({ onSelect }: { onSelect: (p: Place) => void }) {
         aria-label="Ort suchen"
         placeholder="Ort oder Postleitzahl suchen"
         autoComplete="off"
+        autoFocus={autoFocus}
         value={query}
         onChange={(e) => {
           setQuery(e.target.value);

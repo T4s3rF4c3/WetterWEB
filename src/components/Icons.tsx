@@ -32,6 +32,21 @@ const UI: Record<string, ReactNode> = {
   ),
   check: <path d="m5 12.5 4.5 4.5L19 7" />,
   close: <path d="M6 6l12 12M18 6 6 18" />,
+  radar: (
+    <>
+      <circle cx="12" cy="12" r="9" />
+      <circle cx="12" cy="12" r="4.5" />
+      <path d="M12 12l6.4-6.4" />
+    </>
+  ),
+  calendar: (
+    <>
+      <rect x="3.5" y="5" width="17" height="15.5" rx="3.5" />
+      <path d="M3.5 10h17M8 2.8v4M16 2.8v4" />
+    </>
+  ),
+  chart: <path d="M3 17l5-6 4 3.5L21 6M3 21h18" />,
+  next: <path d="m9 5 7 7-7 7" />,
   arrow: <path d="M12 20V5M6 11l6-6 6 6" />,
 };
 
@@ -184,6 +199,15 @@ export function WeatherIcon({ kind, size = 48 }: { kind: string; size?: number }
   return (
     <svg width={size} height={size} viewBox="0 0 48 48" aria-hidden="true">
       {WX[kind] ?? WX.cloudy}
+    </svg>
+  );
+}
+
+export function Logo({ size = 26 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 48 48" aria-hidden="true">
+      <circle cx="17" cy="17" r="9" fill="var(--wx-sun)" />
+      <path d="M14 38h20a8 8 0 0 0 1-15.9A11 11 0 0 0 13.6 24 7 7 0 0 0 14 38z" fill="var(--wx-cloud)" />
     </svg>
   );
 }
