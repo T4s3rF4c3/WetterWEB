@@ -2,6 +2,8 @@
 
 Eine Wetterseite, die mehrere Quellen an einem Ort zusammenführt: DWD-Regenradar, amtliche Warnungen, Stationsmesswerte und die Vorhersagen von sieben Wettermodellen im direkten Vergleich. Vorbild war [moritztw/WarnWetterWeb](https://github.com/moritztw/WarnWetterWeb).
 
+**Live:** <https://t4s3rf4c3.github.io/WetterWEB/> (wird bei jedem Push auf `main` neu veröffentlicht)
+
 ## Was die Seite zeigt
 
 - **Jetzt:** Messwerte der nächsten DWD-Station, gefühlte Temperatur, Sonnenauf- und -untergang, Sonnenstunden, dazu der Wert, den die Modelle für diese Stunde berechnen.
